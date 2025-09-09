@@ -1,0 +1,36 @@
+<div class="order-card">
+  <h1>Order Card</h1>
+
+  <div>
+    <p><b>Recipe:</b> {{ recipeName }}</p>
+    <p><b>Orders:</b> {{ orders }}</p>
+    <p><b>Main Ingredients:</b> {{ mainIngredients }}</p>
+  </div>
+
+  <hr>
+
+  <div class="press">
+    <input type="text" [value]="recipeName" readonly>
+    <input type="number" [value]="orders" readonly>
+    <input type="text" [value]="mainIngredients" readonly>
+  </div>
+
+  <hr>
+
+  <div class="press">
+    <h2>Enter Update</h2>
+    <label>
+      Recipe Name:
+      <input type="text" [formControl]="newRecipeName">
+    </label>
+    <label>
+      Orders:
+      <input type="number" [formControl]="newOrders">
+    </label>
+    <label>
+      Ingredients:
+      <input type="text" [formControl]="newIngredients">
+    </label>
+    <button (click)="updateRecipe()">Update Recipe</button>
+  </div>
+</div>
